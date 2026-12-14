@@ -10,6 +10,8 @@ I ran five common monitoring rules over **4.49 million synthetic bank transfers*
 
 ---
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Key results
 
 | | Current (5 rules) | Recommended package |
